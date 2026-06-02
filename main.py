@@ -4,10 +4,10 @@ import os
 
 app = FastAPI()
 
-##client = OpenAI(
-    ##api_key=os.getenv("API_KEY"),
-    ##base_url=os.getenv("BASE_URL")
-##)
+client = OpenAI(
+    api_key=os.getenv("API_KEY"),
+    base_url=os.getenv("BASE_URL")
+)
 
 
 @app.get("/")
